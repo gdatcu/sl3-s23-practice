@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# Log4j2 (fișierele de log)
+logs/
+
+# Allure (dacă rezultatele ajung în rădăcina proiectului)
+allure-results/
+allure-report/
+
+# IntelliJ / VS Code / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Variabile locale - NU le urcați pe GitHub!
+.env
