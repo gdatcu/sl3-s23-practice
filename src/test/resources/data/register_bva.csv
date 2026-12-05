@@ -1,0 +1,9 @@
+case,first_name,last_name,password,expected_status
+first_name_1,A,Pop,Secret123!,422
+first_name_2,Al,Pop,Secret123!,201
+first_name_25,AAAAAAAAAAAAAAAAAAAAAAAAA,Pop,Secret123!,201
+first_name_26,AAAAAAAAAAAAAAAAAAAAAAAAAA,Pop,Secret123!,422
+last_name_1,Ana,P,Secret123!,422
+last_name_26,Ana,PPPPPPPPPPPPPPPPPPPPPPPPPP,Secret123!,422
+password_4,Ana,Pop,abcd,422
+password_5,Ana,Pop,abcde,201
