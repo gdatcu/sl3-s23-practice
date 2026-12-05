@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- src/test/resources/log4j2.xml (vezi Sesiunea 21, Capitolul 1 - reutilizat in Sesiunea 23) -->
+<Configuration status="WARN">
+    <Appenders>
+        <!-- Consola: ce vedem in IDE si in Console Output-ul din Jenkins / GitHub Actions -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- Fisier: arhivat de Jenkins (archiveArtifacts 'logs/**/*.log') -->
+        <File name="File" fileName="logs/test_execution.log" append="false">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n"/>
+        </File>
+    </Appenders>
+
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+        </Root>
+    </Loggers>
+</Configuration>
